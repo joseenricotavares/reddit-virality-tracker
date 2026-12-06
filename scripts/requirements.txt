@@ -1,0 +1,6 @@
+# The landing script's dependencies. It lives outside the package, so they stay out of pyproject.toml.
+duckdb==2.0.0
+libtorrent==2.1.1
+orjson==3.13.0
+pyarrow==26.0.0
+zstandard==0.25.0
