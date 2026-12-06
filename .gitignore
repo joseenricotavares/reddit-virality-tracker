@@ -1,0 +1,30 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Build artefacts
+build/
+dist/
+
+# Secrets: .github/setup/bootstrap.sh pushes them to GitHub; they are never committed.
+.github/.secrets.env
+
+# Data: downloaded or derived, and far too big for git. The folders stay through their .gitkeep files.
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Experiment tracking: the local MLflow store the notebooks write to.
+mlflow/
+
+# Notebooks that answer personal questions, not the project's.
+notebooks/private/
+
+# The model's weights: too big for git. What describes them (card, manifest, recipe) is versioned in model/.
+/model/text/
+/model/tabular/
